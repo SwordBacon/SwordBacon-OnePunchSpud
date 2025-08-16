@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+
+[deps]
+
+files=[ "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.en.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.ru.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.sp.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.cn.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.jp.translation" ]
+
+source_file="res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.csv"
+dest_files=[ "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.en.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.ru.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.sp.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.cn.translation", "res://mods-unpacked/SwordBacon-OnePunchSpud/translations/baconmods_text.jp.translation" ]
+
+[params]
+
+compress=true
+delimiter=0

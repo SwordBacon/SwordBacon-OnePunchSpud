@@ -1,0 +1,9 @@
+keys,en,ru,sp,cn,jp
+CHARACTER_SWORDBACON_ONEPUNCH,Saitato,Сайтапка,Saitato,埼马薯,サイタイモ
+,,,,,
+EFFECT_SWORDBACON_LAST_MINUTE_PUNCH,You gain a Tier IV Power Fist during the last 5 seconds of each wave,Вы получаете силовой кулак IV уровня в последние 5 секунд каждой волны,Obtienes un Puño de Poder de nivel IV durante los últimos 5 segundos de cada oleada,你会在每波的最后 5 秒获得一把四阶动力拳套,各ウェーブの最後の5秒間にティアIVパワーフィストを獲得します
+EFFECT_SWORDBACON_STAT_STEPS,{1} increases by [color=#00ff00]10%[/color] every time you run 10km,"{1} увеличивается на [color=#00ff00]10%[/color] каждый раз, когда вы пробегаете 10 км",{1} aumenta un [color=#00ff00]10%[/color] cada vez que corres 10 km,{1} 每当你跑完 10 公里时提升 [color=#00ff00]10%[/color],{1}は10km走るごとに[color=#00ff00]10%[/color]増加します
+,,,,,
+,,,,,
+SWORDBACON_ITEM_SERIOUS_TRAINING,Serious Training,Серьёзная тренировка,Entrenamiento Serio,严格训练,本格的な訓練
+EFFECT_SWORDBACON_ELITE_SPAWN,An elite will spawn next wave,В следующей волне появится элитный враг,Un élite aparecerá en la próxima oleada,下一波会出现一名精英,次のウェーブでエリートが出現します

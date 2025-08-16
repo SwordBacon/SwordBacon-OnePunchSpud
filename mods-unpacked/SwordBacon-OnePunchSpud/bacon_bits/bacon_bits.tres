@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=5 format=2]
+
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/bacon_bits.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/characters/swordbacon_onepunch/swordbacon_onepunch_data.tres" type="Resource" id=2]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/challenges/swordbacon_chal_onepunch_data.tres" type="Resource" id=3]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/items/swordbacon_serious_training/swordbacon_serious_training.tres" type="Resource" id=4]
+
+[resource]
+script = ExtResource( 1 )
+characters = [ ExtResource( 2 ) ]
+items = [ ExtResource( 4 ) ]
+weapons = [  ]
+weapons_characters = [  ]
+sets = [  ]
+challenges = [ ExtResource( 3 ) ]
+upgrades = [  ]
+consumables = [  ]
+elites = [  ]
+difficulties = [  ]
+debug_items = [  ]
+debug_weapons = [  ]

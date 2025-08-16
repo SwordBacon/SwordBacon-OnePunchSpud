@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=7 format=2]
+
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/items/swordbacon_serious_training/effects/swordbacon_item_serious_training_effect2.tres" type="Resource" id=1]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/items/swordbacon_serious_training/effects/swordbacon_item_serious_training_effect1a.tres" type="Resource" id=2]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/items/swordbacon_serious_training/swordbacon_serious_training.png" type="Texture" id=4]
+[ext_resource path="res://items/global/item_data.gd" type="Script" id=5]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/items/swordbacon_serious_training/effects/swordbacon_item_serious_training_effect2a.tres" type="Resource" id=6]
+[ext_resource path="res://mods-unpacked/SwordBacon-OnePunchSpud/content/items/swordbacon_serious_training/effects/swordbacon_item_serious_training_effect4.tres" type="Resource" id=7]
+
+[resource]
+script = ExtResource( 5 )
+my_id = "swordbacon_item_serious_training"
+unlocked_by_default = false
+icon = ExtResource( 4 )
+name = "SWORDBACON_ITEM_SERIOUS_TRAINING"
+tier = 3
+value = 100
+effects = [ ExtResource( 2 ), ExtResource( 1 ), ExtResource( 6 ), ExtResource( 7 ) ]
+tracking_text = ""
+is_lockable = true
+is_cursed = false
+curse_factor = 0.0
+max_nb = -1
+item_appearances = [  ]
+tags = [ "stat_speed", "xp_gain" ]

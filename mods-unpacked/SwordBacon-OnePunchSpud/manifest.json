@@ -1,0 +1,17 @@
+{
+    "name": "OnePunchSpud",
+    "namespace": "SwordBacon",
+    "version_number": "1.0.0",
+    "description": "Destroy your enemies in one punch!",
+    "website_url": "https://github.com/SwordBacon/SwordBacon-OnePunchSpud",
+    "dependencies": [],
+    "extra": {
+        "godot": {
+            "incompatibilities": [],
+            "authors": ["SwordBacon"],
+            "compatible_mod_loader_version": "3.0.0",
+            "compatible_game_version": ["1.1.11"],
+            "config_defaults": {}
+        }
+    }
+}
